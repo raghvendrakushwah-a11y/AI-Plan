@@ -1,3 +1,7 @@
 tiktoken
 pypdf
-langchain
+langchain-openrouter
+openai
+fastapi
+python-dotenv
+numpy
